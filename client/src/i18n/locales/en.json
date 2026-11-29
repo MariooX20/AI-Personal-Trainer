@@ -1,0 +1,276 @@
+{
+    "brand": "FitCoach",
+    "nav": {
+        "dash": "Home",
+        "workout": "Workout",
+        "nutrition": "Nutrition",
+        "features": "Features",
+        "login": "Log in",
+        "start": "Start free",
+        "tracker": "Tracker",
+        "progress": "Progress"
+    },
+    "hero": {
+        "title": "An AI coach that builds your workout and nutrition plan around you",
+        "sub": "Answer a few questions about your body, goal and budget. We'll prepare a training schedule and a meal plan from foods you actually eat, then follow up day by day.",
+        "cta": "Build my plan",
+        "cta2": "See features",
+        "ringLabel": "kcal left today",
+        "protein": "Protein",
+        "carbs": "Carbs",
+        "fat": "Fat"
+    },
+    "features": {
+        "title": "Everything in one place",
+        "workout": {
+            "t": "Personalized workout plan",
+            "d": "A split that fits your days, equipment and level, with alternatives for every exercise."
+        },
+        "nutrition": {
+            "t": "Meals from your own foods",
+            "d": "Calculated portions that respect your budget, allergies and preferences."
+        },
+        "tracker": {
+            "t": "Nutrition tracker",
+            "d": "Log meals and see remaining calories and protein in real time."
+        },
+        "ai": {
+            "t": "Bilingual AI assistant",
+            "d": "Type \"I ate 200g rice and chicken\" and it calculates and logs it once you confirm."
+        }
+    },
+    "footer": {
+        "note": "For education only; not a substitute for professional advice. If you have a medical condition or injury, consult your doctor first."
+    },
+    "auth": {
+        "loginTitle": "Log in",
+        "signupTitle": "Create your account",
+        "forgotTitle": "Reset your password",
+        "newPassword": "Set a new password",
+        "email": "Email",
+        "password": "Password",
+        "name": "Full name",
+        "forgot": "Forgot your password?",
+        "noAccount": "No account yet?",
+        "haveAccount": "Already have an account?",
+        "sendLink": "Send reset link",
+        "save": "Save password",
+        "logout": "Log out",
+        "welcome": "Welcome, {{name}}",
+        "checkEmail": "We sent a confirmation link to your email. Open it, then log in.",
+        "resetSent": "If that email is registered, you'll get a link shortly.",
+        "err": {
+            "generic": "Something went wrong. Try again.",
+            "invalid_credentials": "Email or password is incorrect.",
+            "weak_password": "Password must be at least 8 characters.",
+            "exists": "This email is already registered. Try logging in."
+        }
+    },
+    "ob": {
+        "step": "Step {{n}} of {{total}}",
+        "s1": "About you",
+        "s2": "Training",
+        "s3": "Nutrition",
+        "s4": "Review",
+        "optional": "(optional)",
+        "maxTwo": "(up to 2)",
+        "next": "Next",
+        "back": "Back",
+        "edit": "Edit",
+        "generate": "Generate my plan",
+        "tagHint": "Type and press Enter",
+        "disclaimer": "These plans are educational and don't replace a doctor or qualified professional, especially if you have a medical condition, injury or allergy.",
+        "load": [
+            "Analyzing your fitness profile...",
+            "Calculating your daily calorie requirements...",
+            "Building your personalized workout plan...",
+            "Preparing your nutrition strategy..."
+        ],
+        "f": {
+            "name": "Full name",
+            "age": "Age",
+            "height": "Height (cm)",
+            "weight": "Weight (kg)",
+            "gender": "Gender",
+            "goal": "Your goal",
+            "days": "How many days a week can you train?",
+            "split": "Preferred workout split",
+            "place": "Where do you train?",
+            "level": "Training experience",
+            "injuries": "Injuries or limitations",
+            "meals": "Meals per day",
+            "dislikes": "Foods I don't like or want",
+            "loves": "Foods I love and want included",
+            "restr": "Dietary restrictions",
+            "allergies": "Allergies",
+            "cuisine": "Preferred cuisine",
+            "supps": "Supplements you use"
+        },
+        "opt": {
+            "male": "Male",
+            "female": "Female",
+            "bulk": "Muscle gain",
+            "cut": "Fat loss",
+            "recomp": "Body recomposition",
+            "general": "General fitness",
+            "strength": "Strength building",
+            "ppl": "Push Pull Legs",
+            "arnold": "Arnold Split",
+            "upper_lower": "Upper / Lower",
+            "full": "Full body",
+            "bro": "Bro Split",
+            "ai": "Let AI choose / I don't know",
+            "gym": "Gym",
+            "home": "Home",
+            "beginner": "Beginner",
+            "intermediate": "Intermediate",
+            "advanced": "Advanced",
+            "vegetarian": "Vegetarian",
+            "vegan": "Vegan",
+            "halal": "Halal",
+            "lowcarb": "Low carb"
+        },
+        "genErr": "Couldn't generate your plan right now. Please try again shortly."
+    },
+    "dash": {
+        "goal": "Your goal",
+        "body": "Your body",
+        "weight": "Weight",
+        "height": "Height",
+        "bmi": "BMI",
+        "kcal": "Daily kcal",
+        "protein": "Protein",
+        "carbs": "Carbs",
+        "fat": "Fat",
+        "bmiNote": "BMI is a rough estimate that can't tell muscle from fat; don't rely on it alone.",
+        "todayNutrition": "Today's nutrition",
+        "todayWorkout": "Today's workout",
+        "noPlan": "No plan yet.",
+        "start": "Start workout",
+        "allDone": "You finished every workout this week 💪",
+        "week": "This week",
+        "completed": "workouts completed",
+        "schedule": "Weekly schedule",
+        "scheduleHint": "Assign your workouts and rest days across the week.",
+        "rest": "Rest day",
+        "restMsg": "Recovery day — focus on rest, hydration, and protein.",
+        "viewWorkouts": "View all workouts",
+        "autoFill": "Auto-assign",
+        "todayTag": "Today",
+        "days": {
+            "sat": "Saturday",
+            "sun": "Sunday",
+            "mon": "Monday",
+            "tue": "Tuesday",
+            "wed": "Wednesday",
+            "thu": "Thursday",
+            "fri": "Friday"
+        }
+    },
+    "wk": {
+        "warmup": "Warm-up",
+        "rest": "Rest",
+        "sec": "s",
+        "weight": "Weight (kg)",
+        "set": "Set {{n}}",
+        "how": "How to + alternatives",
+        "alt": "Alternatives",
+        "progress": "Progression",
+        "complete": "Complete workout",
+        "done": "Day completed ✓",
+        "editWeights": "Edit weights",
+        "saveChanges": "Save changes",
+        "saved": "Weights updated ✓",
+        "mismatch": "This plan was written in Arabic. Regenerate in English?",
+        "regenLang": "Switch plan to English"
+    },
+    "nu": {
+        "maint": "Maintenance",
+        "target": "Your target",
+        "regen": "Regenerate plan",
+        "confirm": "This will replace your current nutrition plan. Continue?",
+        "off": "This plan totals {{kcal}} kcal, slightly off your target. You can regenerate.",
+        "disc": "Nutrition values are estimates from a food table still under review."
+    },
+    "tr": {
+        "today": "Today",
+        "target": "Target",
+        "eaten": "Eaten",
+        "remaining": "left",
+        "over": "over",
+        "add": "Add",
+        "addTo": "Add to",
+        "del": "Delete",
+        "qty": "Quantity",
+        "name": "Food name",
+        "search": "Search foods...",
+        "none": "Nothing found.",
+        "unverified": "Unverified values",
+        "estimate": "estimate",
+        "copyPrev": "Copy previous meal",
+        "nothingToCopy": "No previous meal to copy.",
+        "customNote": "Values you enter yourself are saved as your own estimate. Enter the totals for the whole quantity.",
+        "m": {
+            "breakfast": "Breakfast",
+            "lunch": "Lunch",
+            "dinner": "Dinner",
+            "snacks": "Snacks"
+        },
+        "tab": {
+            "search": "Search",
+            "plan": "From my plan",
+            "recent": "Recent",
+            "custom": "Custom"
+        },
+        "u": {
+            "g": "g",
+            "ml": "ml",
+            "piece": "piece",
+            "serving": "serving"
+        },
+        "f": {
+            "kcal": "kcal",
+            "protein": "Protein",
+            "carbs": "Carbs",
+            "fat": "Fat"
+        }
+    },
+    "fa": {
+        "title": "Nutrition assistant",
+        "hint": "Tell me what you ate, or ask what's left for today.",
+        "placeholder": "I ate 200g rice...",
+        "examples": [
+            "I ate 200g rice and 150g chicken, add them to lunch",
+            "How much protein do I have left today?",
+            "Suggest a meal with 40g protein",
+            "Can I replace chicken with tuna?"
+        ],
+        "confirm": "Add to log",
+        "cancel": "Cancel",
+        "added": "Added to your log.",
+        "err": "Couldn't reply right now. Try again.",
+        "unmatched": "Not in the food database",
+        "estimates": "Values are estimates from the food table. Check before confirming.",
+        "estimate": "estimate",
+        "clear": "New chat"
+    },
+    "pg": {
+        "log": "Log your measurements",
+        "date": "Date",
+        "weight": "Weight (kg)",
+        "saveBtn": "Save",
+        "saved": "Saved ✓",
+        "m": {
+            "waist": "Waist",
+            "chest": "Chest",
+            "arm": "Arm",
+            "hips": "Hips"
+        },
+        "chart": "Weight over time",
+        "needTwo": "Log your weight at least twice to see the chart.",
+        "prs": "Personal records (kg)",
+        "history": "Recent workouts",
+        "none": "No data yet.",
+        "all": "Show all ({{n}})"
+    }
+}

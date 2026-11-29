@@ -1,0 +1,9 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+:root{color-scheme:dark}
+html[lang='ar'] body{font-family:'Cairo',sans-serif}
+html[lang='en'] body{font-family:'Inter',sans-serif}
+body{background:#0E0F0C;color:#F2F4EC}
+:focus-visible{outline:2px solid #C6F432;outline-offset:2px}
+@keyframes ring{from{stroke-dashoffset:264}}
+.ring-anim{animation:ring 1.4s cubic-bezier(.2,.8,.2,1) both}
+@media (prefers-reduced-motion:reduce){.ring-anim{animation:none}}
